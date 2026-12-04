@@ -7,7 +7,7 @@ FROM complaints.weekly_issue
 WHERE weekly_change > 0
 ORDER BY week_start DESC, product, contribution_rank, issue;
 
--- Find late cases from the demo reporting week.
+-- Find late cases for the week beginning January 20, 2025.
 SELECT complaint_id, received, company, issue, batch_id
 FROM complaints.case_detail
 WHERE received >= DATE '2025-01-20'
